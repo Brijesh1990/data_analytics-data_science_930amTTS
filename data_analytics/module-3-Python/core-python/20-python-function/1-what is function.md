@@ -140,3 +140,39 @@ print("Modulas of numbers is :",calc.md())
 
 
 ```
+
+# types of function ? 
+1. there are two types of function 
+
+   - user defined function 
+   - pre-defined function 
+
+**examples of user define function**
+1. which function is defined by user i.e called user defined function
+ 
+```
+
+def meet():
+    fname="Rohan\n"
+    lname="Pandya\n"
+    age=34
+    print(f"my firstname is : {fname}  My lastname is :  {lname}  my age is :{age}") 
+
+meet()
+```
+
+
+**examples of pre-define function**
+1. which function is defined by system used in python  i.e called pre-defined  function
+
+```
+str='i am deep'
+res=str.upper()
+print(res)
+
+```
+# how to call function ? 
+
+- There are two way to call any function 
+1. function call by value
+2. function call by reference
