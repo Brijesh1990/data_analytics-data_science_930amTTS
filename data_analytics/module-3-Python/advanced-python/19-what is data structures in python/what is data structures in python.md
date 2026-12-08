@@ -13,4 +13,4 @@
 2. list (mutable)
 3. dictionary (mutable)
 4. tuple (immutable)
-5. set (immutable)
+5. set (mutable)
